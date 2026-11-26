@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+__MACOSX/
+.DS_Store
+*.code-workspace
+LAB4_NOTES.md
